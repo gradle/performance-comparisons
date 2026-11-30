@@ -3,7 +3,7 @@ def mirror = new File(gradle.startParameter.projectProperties['mirrorPath']?:'re
 if (!mirror.exists() || mirror.list().length==0 ) {
    println "Mirror not found, using Maven Central"
    gradle.allprojects {
-       it.setProperty('mavenRepoURL', 'https://repo1.maven.org/maven2')
+       it.setProperty('mavenRepoURL', 'https://repo.maven.apache.org/maven2')
    }
 
    gradle.buildFinished {
