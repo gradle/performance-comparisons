@@ -13,7 +13,7 @@ repositories {
 
 
 dependencies {
-    compile 'commons-lang:commons-lang:2.5'
+    compile 'org.apache.commons:commons-lang3:3.22.0'
     compile "commons-httpclient:commons-httpclient:3.0"
     compile "commons-codec:commons-codec:1.2"
     compile "org.slf4j:jcl-over-slf4j:1.7.10"
